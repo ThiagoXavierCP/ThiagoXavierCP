@@ -59,14 +59,29 @@ Em paralelo, sou fundador da **Kernne**, um estúdio de software que cria apps, 
 
 </div>
 
-## 🚀 Projetos em destaque
+## 🧪 Projetos open source
 
-| Projeto | Descrição | Stack |
+| Projeto | Destaques | Stack | CI |
+|---|---|---|---|
+| [**booking-api**](https://github.com/ThiagoXavierCP/booking-api) | API de reserva de salas sem conflito de horário, mesmo com requisições simultâneas (exclusion constraint no PostgreSQL), e cache de disponibilidade no Redis | `Java 21` `Spring Boot` `PostgreSQL` `Redis` `Testcontainers` | [![CI](https://github.com/ThiagoXavierCP/booking-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/booking-api/actions/workflows/ci.yml) |
+| [**order-events**](https://github.com/ThiagoXavierCP/order-events) | Microsserviços orientados a eventos com Transactional Outbox, consumidor idempotente, retry e dead letter queue | `Java 21` `Spring Boot` `RabbitMQ` `PostgreSQL` | [![CI](https://github.com/ThiagoXavierCP/order-events/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/order-events/actions/workflows/ci.yml) |
+| [**task-manager-api**](https://github.com/ThiagoXavierCP/task-manager-api) | API REST com autenticação JWT stateless, isolamento por usuário, filtros dinâmicos e paginação | `Java 21` `Spring Security` `PostgreSQL` `Flyway` | [![CI](https://github.com/ThiagoXavierCP/task-manager-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/task-manager-api/actions/workflows/ci.yml) |
+
+## 🚀 Produtos criados na Kernne
+
+| Produto | Descrição | Stack | Link |
+|---|---|---|---|
+| **Scheddule** | SaaS de agendamento, fluxo de caixa e estoque para negócios de serviço (pet shops, salões, barbearias) | `React` `Supabase` | [Ver produto](https://scheddule.app) · 🔒 código proprietário |
+| **Evo360** | App de bem-estar para uma clínica multiespecialidades | `React Native` `Supabase` | [Repositório](https://github.com/Kernne-HQ/evo360) |
+| **CotaUp** | Plataforma SaaS B2B de cotação e negociação entre empresas e fornecedores | `React` `Supabase` | 🔒 código proprietário |
+
+## 🏢 Trabalho profissional
+
+| Trabalho | Descrição | Stack |
 |---|---|---|
-| **CotaUp** | Plataforma SaaS B2B de cotação e negociação entre empresas e fornecedores | `React` `Supabase` |
-| **Scheddule** | SaaS de agendamento para negócios de serviço (pet shops, salões, barbearias) | `React` `Supabase` |
-| **Evo360** | App de bem-estar para uma clínica multiespecialidades | `React Native` `Supabase` |
-| **Automações corporativas** | Robôs Java e fluxos BPM para cadastros, compras e sincronização de usuários | `Java` `SQL Server` `Lecom BPM` |
+| **Automações corporativas** | Robôs Java e fluxos BPM para cadastro de fornecedores, compras e sincronização de usuários na área da saúde | `Java` `SQL Server` `Lecom BPM` |
+
+<sub>🔒 Código da empresa, não público.</sub>
 
 ## 📊 GitHub Stats
 

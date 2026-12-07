@@ -59,14 +59,29 @@ I'm also the founder of **Kernne**, a software studio that builds apps, websites
 
 </div>
 
-## 🚀 Featured projects
+## 🧪 Open source projects
 
-| Project | Description | Stack |
+| Project | Highlights | Stack | CI |
+|---|---|---|---|
+| [**booking-api**](https://github.com/ThiagoXavierCP/booking-api) | Room booking API that never double-books, even under concurrent requests (PostgreSQL exclusion constraint), with Redis availability cache | `Java 21` `Spring Boot` `PostgreSQL` `Redis` `Testcontainers` | [![CI](https://github.com/ThiagoXavierCP/booking-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/booking-api/actions/workflows/ci.yml) |
+| [**order-events**](https://github.com/ThiagoXavierCP/order-events) | Event-driven microservices with Transactional Outbox, idempotent consumer, retries and dead letter queue | `Java 21` `Spring Boot` `RabbitMQ` `PostgreSQL` | [![CI](https://github.com/ThiagoXavierCP/order-events/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/order-events/actions/workflows/ci.yml) |
+| [**task-manager-api**](https://github.com/ThiagoXavierCP/task-manager-api) | REST API with stateless JWT auth, per-user isolation, dynamic filters and pagination | `Java 21` `Spring Security` `PostgreSQL` `Flyway` | [![CI](https://github.com/ThiagoXavierCP/task-manager-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ThiagoXavierCP/task-manager-api/actions/workflows/ci.yml) |
+
+## 🚀 Products built at Kernne
+
+| Product | Description | Stack | Link |
+|---|---|---|---|
+| **Scheddule** | Scheduling, cash flow and inventory SaaS for service businesses (pet shops, salons, barbershops) | `React` `Supabase` | [Live product](https://scheddule.app) · 🔒 proprietary code |
+| **Evo360** | Wellness app for a multi-specialty clinic | `React Native` `Supabase` | [Repository](https://github.com/Kernne-HQ/evo360) |
+| **CotaUp** | B2B SaaS platform for quotes and negotiation between companies and suppliers | `React` `Supabase` | 🔒 proprietary code |
+
+## 🏢 Professional work
+
+| Work | Description | Stack |
 |---|---|---|
-| **CotaUp** | B2B SaaS platform for quotes and negotiation between companies and suppliers | `React` `Supabase` |
-| **Scheddule** | Scheduling SaaS for service businesses (pet shops, salons, barbershops) | `React` `Supabase` |
-| **Evo360** | Wellness app for a multi-specialty clinic | `React Native` `Supabase` |
-| **Enterprise automations** | Java robots and BPM workflows for vendor onboarding, procurement and user sync | `Java` `SQL Server` `Lecom BPM` |
+| **Enterprise automations** | Java robots and BPM workflows for vendor onboarding, procurement and user sync in healthcare | `Java` `SQL Server` `Lecom BPM` |
+
+<sub>🔒 Company code, not public.</sub>
 
 ## 📊 GitHub stats
 
