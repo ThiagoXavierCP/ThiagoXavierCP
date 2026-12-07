@@ -73,7 +73,7 @@ Em paralelo, sou fundador da **Kernne**, um estúdio de software que cria apps, 
 |---|---|---|---|
 | **Scheddule** | SaaS de agendamento, fluxo de caixa e estoque para negócios de serviço (pet shops, salões, barbearias) | `React` `Supabase` | [Ver produto](https://scheddule.app) · 🔒 código proprietário |
 | **Evo360** | App de bem-estar para uma clínica multiespecialidades | `React Native` `Supabase` | [Repositório](https://github.com/Kernne-HQ/evo360) |
-| **CotaUp** | Plataforma SaaS B2B de cotação e negociação entre empresas e fornecedores | `React` `Supabase` | 🔒 código proprietário |
+| **CotaUp** | Plataforma SaaS B2B de cotação e negociação entre empresas e fornecedores | `React` `Supabase` | [Ver produto](https://cotaup.com) · 🔒 código proprietário |
 
 ## 🏢 Trabalho profissional
 
