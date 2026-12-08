@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=180&section=header&text=Thiago%20Xavier&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Automa%C3%A7%C3%A3o&descAlignY=60&descSize=18" width="100%" alt="Thiago Xavier"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=180&section=header&text=Thiago%20Xavier&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Python&descAlignY=60&descSize=18" width="100%" alt="Thiago Xavier"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1F6FEB&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%7C+APIs+REST;Automa%C3%A7%C3%A3o+de+processos+(BPM);SQL+Server+%7C+T-SQL+%7C+Integra%C3%A7%C3%B5es;Fundador+da+Kernne+%7C+SaaS+para+PMEs" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1F6FEB&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%7C+APIs+REST;Aplica%C3%A7%C3%B5es+de+IA+com+LLMs+e+RAG;Automa%C3%A7%C3%A3o+de+processos+(BPM);SQL+Server+%7C+T-SQL+%7C+Integra%C3%A7%C3%B5es;Fundador+da+Kernne+%7C+SaaS+para+PMEs" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/thiagoxaviercp/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Desenvolvedor de Software**, atuando como **Analista de Sistemas no Grupo Fleury**, onde desenvolvo **backend, integrações e automações de processos corporativos** com **Java, Spring Boot, SQL Server e Lecom BPM** em **ambientes de missão crítica**. Meu dia a dia é transformar processos manuais em fluxos automatizados, confiáveis e auditáveis, integrando **ERP, Senior e sistemas internos**. Atuo no ciclo completo: análise de requisitos, desenvolvimento, code review e sustentação.
+Sou **Engenheiro de Software**, atuando como **Analista de Sistemas no Grupo Fleury**, onde desenvolvo **backend, integrações e automações de processos corporativos** com **Java, Spring Boot, SQL Server e Lecom BPM** em **ambientes de missão crítica**. Meu dia a dia é transformar processos manuais em fluxos automatizados, confiáveis e auditáveis, integrando **ERP, Senior e sistemas internos**. Atuo no ciclo completo: análise de requisitos, desenvolvimento, code review e sustentação.
 
 Em paralelo, sou fundador da **Kernne**, um estúdio de software que cria apps, sites, sistemas e automações para pequenas e médias empresas, com foco em produtos **SaaS B2B**.
 
@@ -99,7 +99,7 @@ Em paralelo, sou fundador da **Kernne**, um estúdio de software que cria apps, 
 
 ## 🤝 Vamos conversar?
 
-Aberto a oportunidades em **desenvolvimento backend Java**, **automação de processos** e **integrações de sistemas**, além de projetos com a **Kernne**.
+Aberto a oportunidades em **engenharia de software**, **IA aplicada a processos de negócio**, **desenvolvimento backend Java** e **integração de sistemas**, inclusive **vagas remotas internacionais**.
 
 <div align="center">
 
