@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=180&section=header&text=Thiago%20Xavier&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Process%20Automation&descAlignY=60&descSize=18" width="100%" alt="Thiago Xavier"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:00b4d8&height=180&section=header&text=Thiago%20Xavier&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20Engineer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Python&descAlignY=60&descSize=18" width="100%" alt="Thiago Xavier"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1F6FEB&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%7C+REST+APIs;Business+process+automation+(BPM);SQL+Server+%7C+T-SQL+%7C+Integrations;Founder+of+Kernne+%7C+SaaS+for+SMBs" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=1F6FEB&center=true&vCenter=true&width=620&lines=Java+%2B+Spring+Boot+%7C+REST+APIs;AI+applications+with+LLMs+and+RAG;Business+process+automation+(BPM);SQL+Server+%7C+T-SQL+%7C+Integrations;Founder+of+Kernne+%7C+SaaS+for+SMBs" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/thiagoxaviercp/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-I'm a **Software Developer** working as a **Systems Analyst at Grupo Fleury**, one of Brazil's largest healthcare companies. I build **backend services, integrations and process automations** with **Java, Spring Boot, SQL Server and Lecom BPM** in **mission-critical environments**, turning manual workflows into reliable, auditable systems and integrating **ERP, Senior and internal platforms**. I work across the full cycle: requirements analysis, development, code review and ongoing support.
+I'm a **Software Engineer** working as a **Systems Analyst at Grupo Fleury**, one of Brazil's largest healthcare companies. I build **backend services, integrations and process automations** with **Java, Spring Boot, SQL Server and Lecom BPM** in **mission-critical environments**, turning manual workflows into reliable, auditable systems and integrating **ERP, Senior and internal platforms**. I work across the full cycle: requirements analysis, development, code review and ongoing support.
 
 I'm also the founder of **Kernne**, a software studio that builds apps, websites, systems and automations for small and medium businesses, focused on **B2B SaaS** products.
 
@@ -99,7 +99,7 @@ I'm also the founder of **Kernne**, a software studio that builds apps, websites
 
 ## 🤝 Let's connect
 
-Open to opportunities in **Java backend development**, **process automation** and **systems integration**, as well as projects with **Kernne**.
+Open to opportunities in **software engineering**, **AI applied to business processes**, **Java backend development** and **systems integration**, including **remote international positions**.
 
 <div align="center">
 
